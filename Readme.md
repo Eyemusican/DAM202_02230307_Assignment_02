@@ -194,34 +194,7 @@ weather_prediction/
 
 ---
 
-## How to Run
 
-### **Prerequisites**
-```bash
-pip install pandas numpy matplotlib seaborn scikit-learn tensorflow
-```
-
-### **Execution**
-Run phases sequentially in Google Colab:
-
-```python
-# Phase 1: Load and clean data
-%run phase1_data_prep.py
-
-# Phase 2: Create target variable
-%run phase2_target_engineering.py
-
-# Phase 3: Engineer features
-%run phase3_feature_engineering.py
-
-# Phase 4: Train and compare models
-%run phase4_model_development.py
-
-# Phase 5: Evaluate and analyze
-%run phase5_evaluation.py
-```
-
----
 
 ## Conclusions
 
@@ -234,16 +207,6 @@ Run phases sequentially in Google Colab:
 4. **Feature engineering proved critical**: Lag features, rolling statistics, and derived variables provided substantial predictive power, enabling even traditional ML algorithms to achieve strong results.
 
 5. **For 6-hour weather prediction**, a combination of comprehensive feature engineering and Random Forest provides an effective, interpretable, and computationally efficient solution.
-
----
-
-## Future Improvements
-
-- **Longer prediction horizons** (24-48 hours) where LSTM/CNN advantages may be more pronounced
-- **Multi-location modeling** to capture spatial weather patterns
-- **Additional features**: Solar radiation, visibility, dew point temperature
-- **Ensemble methods**: Combining Random Forest, LSTM, and CNN predictions
-- **Real-time deployment**: API integration for live weather prediction
 
 ---
 
@@ -261,12 +224,3 @@ Run phases sequentially in Google Colab:
 
 ---
 
-## Author
-**Assignment II - DAM202**  
-**Date:** 2024  
-**Institution:** [Your Institution Name]
-
----
-
-## License
-This project is submitted as part of academic coursework.
